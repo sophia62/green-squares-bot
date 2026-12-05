@@ -991,3 +991,4 @@
 [2026-12-05 07:54:52 AM] Don’t break the streak — commit today!
 [2026-12-05 07:54:52 AM] Small steps every day.
 [2026-12-05 07:54:52 AM] Success is the sum of small efforts, repeated.
+[2026-12-05 07:54:52 AM] Push yourself, because no one else is going to do it for you.
