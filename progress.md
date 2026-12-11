@@ -1021,3 +1021,4 @@
 [2026-12-11 03:42:12 PM] Small steps every day.
 [2026-12-11 03:42:12 PM] Don’t break the streak — commit today!
 [2026-12-11 04:08:58 PM] Even a tiny push moves the needle.
+[2026-12-11 04:08:58 PM] Consistency is more important than intensity.
